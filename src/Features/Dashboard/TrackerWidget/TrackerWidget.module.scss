@@ -4,7 +4,7 @@
 	align-items: center;
 	gap: 8px;
 	padding: 6px 14px 6px 5px;
-	background: linear-gradient(90deg, #f1f3f7 0.19%, #d3def5 64.56%);
+	background: var(--bg-gradient-tracker);
 	border-radius: 24px;
 
 	@media (max-width: 1248px) {
@@ -67,7 +67,7 @@
 	font-weight: 400;
 	line-height: 14px;
 	text-align: left;
-	color: #5f6877;
+	color: var(--text-body);
 	margin: auto;
 	text-wrap: nowrap;
 
@@ -81,7 +81,7 @@
 }
 
 .TrackerWidget-text-highlight {
-	color: #0b101a;
+	color: var(--text-heading);
 }
 
 .TrackerWidget-progressbar {

@@ -12,16 +12,15 @@
 }
 
 .ConcernWidget-tab {
-	background-color: #ffffff;
 	border-top-left-radius: 8px;
 	padding: 6px 10px 3px 20px;
 	font-size: 16px;
 	font-weight: 500;
 	line-height: 24px;
-	color: #0b101a;
+	color: var(--text-heading);
 	position: relative;
 	overflow: hidden;
-	background-color: #e4ebf9;
+	background-color: var(--bg-surface-tint);
 }
 
 .ConcernWidget-tab-container {
@@ -33,6 +32,7 @@
 .ConcernWidget-slope {
 	path {
 		height: 34px;
+		fill: var(--bg-surface-tint);
 	}
 }
 
@@ -48,7 +48,7 @@
 	font-size: 14px;
 	font-weight: 600;
 	line-height: 20px;
-	color: #3b8df5;
+	color: var(--text-link);
 	margin: 0 auto;
 }
 
@@ -63,7 +63,7 @@
 	transition: transform 0.3s ease;
 
 	path {
-		fill: rgba(59, 141, 245, 1);
+		fill: var(--text-link);
 	}
 }
 
@@ -79,7 +79,7 @@
 	display: flex;
 	flex-direction: column;
 	gap: 16px;
-	background-color: #e4ebf9;
+	background-color: var(--bg-surface-tint);
 	padding: 16px;
 	border-radius: 0px 8px 8px 8px;
 	overflow: hidden;

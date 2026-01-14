@@ -2,13 +2,63 @@
 	font-family: Inter, system-ui, Avenir, Helvetica, Arial, sans-serif;
 	line-height: 1.5;
 	font-weight: 400;
-	// color-scheme: light dark;
-	color: rgba(0, 0, 0, 0.87);
-	background-color: #ffffff;
+
+	/* Theme Variables - Light Mode (Default) */
+	--bg-primary: #ffffff;
+	--bg-secondary: #f6f6f6;
+	--bg-card: #ffffff;
+	--bg-surface-tint: #e4ebf9;
+	--bg-gradient-tracker: linear-gradient(90deg, #f1f3f7 0.19%, #d3def5 64.56%);
+	--bg-gradient-age: linear-gradient(
+		172deg,
+		rgba(151, 176, 232, 0.5) 10.15%,
+		rgba(255, 255, 255, 0) 82.07%
+	);
+
+	--text-primary: rgba(0, 0, 0, 0.87);
+	--text-secondary: rgba(0, 0, 0, 0.6);
+	--text-heading: #0b101a;
+	--text-body: #5f6877;
+	--text-link: #3b8df5;
+	--text-highlight: #3f51b5;
+
+	--border-color: #e0e0e0;
+	--shadow-card: 0 2px 4px rgba(0, 0, 0, 0.1);
+
+	/* Base Styles */
+	color: var(--text-primary);
+	background-color: var(--bg-primary);
 	font-synthesis: none;
 	text-rendering: optimizeLegibility;
 	-webkit-font-smoothing: antialiased;
 	-moz-osx-font-smoothing: grayscale;
+}
+
+[data-theme="dark"] {
+	--bg-primary: #121212;
+	--bg-secondary: #1e1e1e;
+	--bg-card: #2c2c2c;
+	--bg-surface-tint: #1e293b;
+	--bg-gradient-tracker: linear-gradient(90deg, #2c3e50 0.19%, #34495e 64.56%);
+	--bg-gradient-age: linear-gradient(
+		172deg,
+		rgba(30, 41, 59, 0.8) 10.15%,
+		rgba(30, 41, 59, 0) 82.07%
+	);
+
+	--text-primary: #ffffff;
+	--text-secondary: rgba(255, 255, 255, 0.7);
+	--text-heading: #f1f5f9;
+	--text-body: #94a3b8;
+	--text-link: #60a5fa;
+	--text-highlight: #7986cb;
+
+	--border-color: #444444;
+	--shadow-card: 0 2px 4px rgba(0, 0, 0, 0.3);
+}
+
+body {
+	transition: background-color 0.3s, color 0.3s;
 }
 
 a {

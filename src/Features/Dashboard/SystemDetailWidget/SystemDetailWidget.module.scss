@@ -23,7 +23,7 @@
 	font-size: 24px;
 	line-height: 32px;
 	margin: 0;
-	color: #21262e;
+	color: var(--text-heading);
 }
 
 .SystemDetailWidget-report {
@@ -37,25 +37,25 @@
 	display: flex;
 	gap: 8px;
 	align-items: center;
-	color: rgba(0, 89, 219, 1);
+	color: var(--text-link);
 	font-weight: 600;
 	font-size: 14px;
 	line-height: 20px;
 	margin: 0;
 	border: none;
-	background-color: white;
+	background-color: var(--bg-card);
 
 	svg {
 		path {
-			fill: rgba(0, 89, 219, 1);
+			fill: var(--text-link);
 		}
 	}
 	&:hover {
 		border: none;
-		color: rgb(2, 53, 129);
+		color: var(--text-highlight);
 		svg {
 			path {
-				fill: rgb(2, 53, 129);
+				fill: var(--text-highlight);
 			}
 		}
 	}
@@ -69,7 +69,7 @@
 
 .SystemDetailWidget-body {
 	margin: 0;
-	color: #5f6877;
+	color: var(--text-body);
 	font-size: 14px;
 	font-weight: 400;
 	line-height: 20px;

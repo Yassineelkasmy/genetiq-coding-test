@@ -1,0 +1,38 @@
+{
+	"dashboard": {
+		"tracker": {
+			"stayTuned": "Stay tuned. We are checking your",
+			"highlight": "Cholesterol",
+			"resultsExpected": "results expected in",
+			"days": "{{count}} days",
+			"days_one": "{{count}} day"
+		},
+		"systemDetail": {
+			"score": {
+				"title": "Systems",
+				"subtitle": "Score",
+				"value": "/ 100"
+			},
+			"viewReport": "View report",
+			"noDetails": "No details available.",
+			"cardiovascular": {
+				"title": "Cardiovascular System",
+				"description": "Cardiovascular system consists of the heart, blood vessels, and blood. It is responsible for transporting oxygen, nutrients, hormones, and waste products throughout the body."
+			}
+		},
+		"age": {
+			"biological": "Biological Age",
+			"chronological": "Chronological Age",
+			"yearsShort": "yrs",
+			"you": "You"
+		},
+		"concerns": {
+			"title": "Key Areas of Concern",
+			"showMore": "Show all",
+			"showLess": "Show Less",
+			"low": "Low",
+			"medium": "Medium",
+			"high": "High"
+		}
+	}
+}

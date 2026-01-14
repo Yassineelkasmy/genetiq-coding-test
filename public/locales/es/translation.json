@@ -1,0 +1,38 @@
+{
+	"dashboard": {
+		"tracker": {
+			"stayTuned": "Mantente atento. Estamos revisando tu",
+			"highlight": "Colesterol",
+			"resultsExpected": "resultados esperados en",
+			"days": "{{count}} días",
+			"days_one": "{{count}} día"
+		},
+		"systemDetail": {
+			"score": {
+				"title": "Sistemas",
+				"subtitle": "Puntuación",
+				"value": "/ 100"
+			},
+			"viewReport": "Ver informe",
+			"noDetails": "No hay detalles disponibles.",
+			"cardiovascular": {
+				"title": "Sistema Cardiovascular",
+				"description": "El sistema cardiovascular consta del corazón, los vasos sanguíneos y la sangre. Es responsable de transportar oxígeno, nutrientes, hormonas y productos de desecho por todo el cuerpo."
+			}
+		},
+		"age": {
+			"biological": "Edad Biológica",
+			"chronological": "Edad Cronológica",
+			"yearsShort": "años",
+			"you": "Tú"
+		},
+		"concerns": {
+			"title": "Áreas Clave de Preocupación",
+			"showMore": "Ver todo",
+			"showLess": "Ver menos",
+			"low": "Bajo",
+			"medium": "Medio",
+			"high": "Alto"
+		}
+	}
+}

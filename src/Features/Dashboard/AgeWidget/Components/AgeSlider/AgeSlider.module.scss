@@ -112,7 +112,7 @@
 	position: relative;
 	height: 1px;
 	width: calc(100% - 30px);
-	background: linear-gradient(to right, white 0%, #c2d3f3 48.78%);
+	background: linear-gradient(to right, var(--bg-card) 0%, #c2d3f3 48.78%);
 	opacity: 0.6;
 }
 
@@ -160,7 +160,7 @@
 }
 
 .AgeSlider-axis-label {
-	color: #0b101a;
+	color: var(--text-heading);
 	text-align: center;
 	font-size: 14px;
 	font-weight: 400;

@@ -5,6 +5,9 @@ import NotificationHub from "./Components/NotificationsHub/NotificationsHub";
 import Profile from "./Components/Profile/Profile";
 import ManageData from "./Components/ManageData/ManageData";
 
+import { ThemeSwitcher } from "../ThemeSwitcher/ThemeSwitcher";
+import { LanguageSwitcher } from "../LanguageSwitcher/LanguageSwitcher";
+
 const Navbar = () => {
 	return (
 		<div className={styles["navbar-container"]}>
@@ -13,6 +16,8 @@ const Navbar = () => {
 			</div>
 			<Navigation />
 			<div className={styles["actions-container"]}>
+				<ThemeSwitcher />
+				<LanguageSwitcher />
 				<ManageData />
 				<NotificationHub IsBadge={true} />
 				<Profile />
